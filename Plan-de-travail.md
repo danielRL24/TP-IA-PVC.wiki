@@ -1,10 +1,8 @@
-# Plan de travail
-
-## 1ère session
+# 1ère session
 
 Inputs (GUI et Fichier Data)
 
-## 2ème session
+# 2ème session
 
 Algo génétique
 * Squelette:
@@ -12,13 +10,13 @@ Algo génétique
   * Selection (*)
   * Terminaison
 
-## 3ème session
+# 3ème session
 
 Opérations génétiques
   * Croisements (*)
   * Mutations (*)
 
-## 4ème session
+# 4ème session
 
 Tests d'intégration
 
