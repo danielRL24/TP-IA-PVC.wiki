@@ -23,4 +23,5 @@ Opérations génétiques
 Tests d'intégration
 
 > (*) à détailler
+>
 > Rendu __15 janvier 2017__
