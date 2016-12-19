@@ -24,4 +24,4 @@ Tests d'intégration
 
 Rendu : __15 janvier 2017__
 
-> (*) à détailler
+> (*) à détailler dans le rapport final
