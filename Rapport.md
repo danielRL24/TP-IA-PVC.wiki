@@ -2,7 +2,7 @@
 
 Le but de ce projet est d’utiliser les algorithmes génétiques pour résoudre (de manière approchée) le problème du voyageur de commerce.
 
-### Représentation du problème
+## Représentation du problème
 
 Une ville est point sur le plan (cordonnées x-y) portant un nom.
 
