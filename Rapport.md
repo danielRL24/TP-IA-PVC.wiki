@@ -21,10 +21,14 @@ La fonction de croisement reçoit en paramètre 4 éléments
 3. Une borne inférieure (premier point de croisement)
 4. Une borne supérieure (deuxième point de croisement)
 
-Le croisement de deux individus est basé sur le croisement en deux points, mais avec des villes. Grâce à la borne inférieure et la borne supérieure, on délimite la zone d'échange. Les villes de la 1ère solution qui se trouvent dans la zone d'échange de la 2ème solution sont supprimées. En commençant à la droite de la zone d’échange (2ème point de croisement) et on tasse les villes restantes en dehors de la zone d'échange en "oubliant" les cases vides. Une fois que les cases vides de la 1ère solution sont dans la zone d'échange, on place les villes se trouvant dans la zone d'échange la 2ème solution dans la zone de la 1ère.
+Le croisement de deux individus est basé sur le croisement en deux points, mais avec des villes. Grâce à la borne inférieure et la borne supérieure, on délimite la zone d'échange. Les villes de la 1ère solution qui se trouvent dans la zone d'échange de la 2ème solution sont supprimées. 
+
+En commençant à la droite de la zone d’échange (2ème point de croisement) et on tasse les villes restantes en dehors de la zone d'échange en "oubliant" les cases vides. Une fois que les cases vides de la 1ère solution sont dans la zone d'échange, on place les villes se trouvant dans la zone d'échange la 2ème solution dans la zone de la 1ère.
+
 Lors de l'entassement, on effectue un premier parcours de la 1er individu en stockant dans une pile pour les villes. Ensuite, un deuxième parcours est effectué pour placer les villes au bon endroit (hors de la zone d'échange). La pile permet de garder l'ordre des villes (FIFO).
 
 En effectue les opérations précédente en inversant les solutions (1ère solution devient la 2ème et vice-versa).
+
 ## Mutation
 
 La mutation sélectionne aléatoirement deux villes d'une solution puis les échange créant ainsi une nouvelle solution. Cette solution est ensuite additionnée à la population.
