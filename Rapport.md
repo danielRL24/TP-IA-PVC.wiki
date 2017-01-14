@@ -5,8 +5,10 @@ Le but de ce projet est d’utiliser les algorithmes génétiques pour résoudre
 ### Représentation du problème
 
 Une ville est point sur le plan (cordonnées x-y) portant un nom.
+
 Une solution (ou un individu) est une liste de villes. Toutes les villes y figurent une seule fois. Une solution possède une longueur permettant de la comparer à d'autres solutions.
-Une population est un ensemble (liste) de solution
+
+Une population est un ensemble (liste) de solution.
 
 ## Sélection
 
