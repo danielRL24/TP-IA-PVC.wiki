@@ -37,8 +37,6 @@ En commençant à la droite de la zone d’échange (2ème point de croisement
 
 Lors de l'entassement, on effectue un premier parcours de la 1er individu en stockant dans une file les villes rencontrées. Ensuite, un deuxième parcours est effectué pour placer les villes au bon endroit (hors de la zone d'échange). La file permet de garder l'ordre des villes (FIFO).
 
-En effectue les opérations précédente en inversant les solutions (1ère solution devient la 2ème et vice-versa).
-
 ### 3.3. Mutation
 
 La mutation sélectionne aléatoirement deux villes d'une solution puis les échange créant ainsi une nouvelle solution. Cette solution est ensuite additionnée à la population.
