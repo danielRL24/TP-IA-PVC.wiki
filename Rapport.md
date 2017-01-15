@@ -10,7 +10,7 @@ Une solution (ou un individu) est une liste de villes. Toutes les villes y figur
 
 Une population est un ensemble (liste) de solution.
 
-## 2. Stratégie générale
+## 2. Stratégie
 
 A chaque itération la population subit une sélection qui la diminuera de moitié. Le repeuplement se fait avec une mutation et un croisement. La mutation crée un nouvel élément sans altérer le membre muté afin d'éviter une dégradation.
 
