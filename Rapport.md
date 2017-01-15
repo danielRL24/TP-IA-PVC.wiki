@@ -24,7 +24,7 @@ La fonction de sélection commence tout d'abord par trier les individus de la po
 
 ### 3.2. Croisement
 
-La fonction de croisement reçoit en paramètre 4 éléments
+La fonction de croisement reçoit en paramètre 4 éléments :
 
 1. Un premier individu
 2. Un deuxième individu
