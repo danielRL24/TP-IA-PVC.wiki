@@ -32,3 +32,9 @@ En effectue les opérations précédente en inversant les solutions (1ère solut
 ## Mutation
 
 La mutation sélectionne aléatoirement deux villes d'une solution puis les échange créant ainsi une nouvelle solution. Cette solution est ensuite additionnée à la population.
+
+## Strategie
+
+A chaque itération la population subit une sélection qui la diminuera de moitié. Le repeuplement se fait avec une mutation et un croisement. La mutation crée un nouvel élément sans altérer le membre muté afin d'éviter une dégradation.
+
+Si une stagnation trop prolongée est détectée (le meilleur n'est pas dépassé pendant 10'000 itérations) le script s'arrête 
