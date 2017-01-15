@@ -35,7 +35,7 @@ Le croisement de deux individus est basé sur le croisement en deux points, mais
 
 En commençant à la droite de la zone d’échange (2ème point de croisement) et on tasse les villes restantes en dehors de la zone d'échange en "oubliant" les cases vides. Une fois que les cases vides de la 1ère solution sont dans la zone d'échange, on place les villes se trouvant dans la zone d'échange la 2ème solution dans la zone de la 1ère.
 
-Lors de l'entassement, on effectue un premier parcours de la 1er individu en stockant dans une pile pour les villes. Ensuite, un deuxième parcours est effectué pour placer les villes au bon endroit (hors de la zone d'échange). La pile permet de garder l'ordre des villes (FIFO).
+Lors de l'entassement, on effectue un premier parcours de la 1er individu en stockant dans une file les villes rencontrées. Ensuite, un deuxième parcours est effectué pour placer les villes au bon endroit (hors de la zone d'échange). La file permet de garder l'ordre des villes (FIFO).
 
 En effectue les opérations précédente en inversant les solutions (1ère solution devient la 2ème et vice-versa).
 
