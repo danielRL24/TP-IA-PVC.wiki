@@ -10,13 +10,19 @@ Une solution (ou un individu) est une liste de villes. Toutes les villes y figur
 
 Une population est un ensemble (liste) de solution.
 
-## 2. Description de fonctions
+## 2. Stratégie générale
 
-### 2.1. Sélection
+A chaque itération la population subit une sélection qui la diminuera de moitié. Le repeuplement se fait avec une mutation et un croisement. La mutation crée un nouvel élément sans altérer le membre muté afin d'éviter une dégradation.
+
+Si une stagnation trop prolongée est détectée (le meilleur n'est pas dépassé pendant 10'000 itérations), le script s'arrête.
+
+## 3. Description de fonctions
+
+### 3.1. Sélection
 
 La fonction de sélection commence tout d'abord par trier les individus de la population selon leurs distances de parcours. Une fois la population triée, on élimine les plus mauvais pour ne garde que la moitié contenant les meilleures solutions. Les individus supprimés seront remplacés plus tard par les solutions résultantes des fonctions de croisement et de mutation.
 
-### 2.2. Croisement
+### 3.2. Croisement
 
 La fonction de croisement reçoit en paramètre 4 éléments
 
@@ -33,12 +39,6 @@ Lors de l'entassement, on effectue un premier parcours de la 1er individu en sto
 
 En effectue les opérations précédente en inversant les solutions (1ère solution devient la 2ème et vice-versa).
 
-### 2.3. Mutation
+### 3.3. Mutation
 
 La mutation sélectionne aléatoirement deux villes d'une solution puis les échange créant ainsi une nouvelle solution. Cette solution est ensuite additionnée à la population.
-
-## 3. Stratégie générale
-
-A chaque itération la population subit une sélection qui la diminuera de moitié. Le repeuplement se fait avec une mutation et un croisement. La mutation crée un nouvel élément sans altérer le membre muté afin d'éviter une dégradation.
-
-Si une stagnation trop prolongée est détectée (le meilleur n'est pas dépassé pendant 10'000 itérations), le script s'arrête.
