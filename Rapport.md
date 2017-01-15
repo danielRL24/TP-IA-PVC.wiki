@@ -14,6 +14,8 @@ Une population est un ensemble (liste) de solution.
 
 A chaque itération la population subit une sélection qui la diminuera de moitié. Le repeuplement se fait avec une mutation et un croisement. La mutation crée un nouvel élément sans altérer le membre muté afin d'éviter une dégradation.
 
+La taille de la population a été établie à 480, car elle donnait des assez bons résultats aux tests. Elle est peut-être moins efficace en cas de nombre élevée de ville. Elle aurait pu varier selon le nombre de ville, mais une fonction de ce type est difficile à trouver
+
 Si une stagnation trop prolongée est détectée (le meilleur n'est pas dépassé pendant 10'000 itérations), le script s'arrête.
 
 ## 3. Description de fonctions
